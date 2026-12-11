@@ -12,7 +12,7 @@ system, binding generator, markdown documentation generator, formatter, and LSP 
 
 > This is a personal project built primarily for my own game development work.
 >
-> [I](https://github.com/rosaeorum) began this endeavor in summer of 2017, and it has finally reached a point of
+> I began this endeavor in summer of 2017, and it has finally reached a point of
 > functionality I consider viable for general use thanks to [AI](https://tess-lang.dev/ai-usage/)-accelerated workflows.
 >
 > Tess is open source and bug reports, ideas, and contributions are welcome, but
